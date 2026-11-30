@@ -1,0 +1,77 @@
+NOTICE — sources and attribution
+
+This dataset is published by Wanyu (https://wanyu.app) under the Creative Commons
+Attribution-ShareAlike 4.0 International License (see LICENSE). It builds on:
+
+1. CC-CEDICT — Chinese-English dictionary by MDBG and its contributors,
+   licensed CC BY-SA 4.0. https://cc-cedict.org/wiki/
+   The English meanings start from CC-CEDICT and were shortened and reviewed;
+   the Spanish meanings were written from them and reviewed.
+
+2. complete-hsk-vocabulary — by Yanis Zafirópulos (Dr.Kameleon), MIT License.
+   https://github.com/drkameleon/complete-hsk-vocabulary
+   Starting point for the word list, levels and pinyin.
+
+3. hsk30 — by Ivan Krasilnikov and others, MIT License.
+   https://github.com/ivankra/hsk30
+   Transcription of the official 2021 list, used to check which readings are
+   official (column official_reading).
+
+4. The official list itself: 国际中文教育中文水平等级标准 (GF 0025-2021),
+   published by the Ministry of Education of the People's Republic of China.
+   http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html
+
+The two MIT licenses require their notices to be kept with copies:
+
+-------------------------------------------------------------------------------
+complete-hsk-vocabulary
+-------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Yanis Zafirópulos
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+hsk30
+-------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2023 Ivan Krasilnikov
+Copyright (c) 2021 Shawky
+Copyright (c) 2021 Pleco Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

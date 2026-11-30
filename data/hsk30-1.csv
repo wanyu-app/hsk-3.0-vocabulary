@@ -1,0 +1,517 @@
+hanzi,pinyin,hsk30_level,hsk20_level,official_reading,meaning_en,meaning_es
+的,de,1,1,true,"(possessive/attributive particle: 's, of)",(partícula posesiva y atributiva); de
+了,le,1,1,true,(particle: completed action or change of state),(partícula de acción completada o de cambio de estado)
+我,wǒ,1,1,true,I; me,yo; me; mí
+是,shì,1,1,true,to be; yes; correct,ser; sí (afirmación); correcto
+你,nǐ,1,1,true,you,tú; te; ti
+你好,nǐ hǎo,1,1,false,hello; hi,hola; ¿qué tal?
+在,zài,1,1,true,to be (located) at; in; (marks action in progress),estar (en un lugar); en; (indica acción en curso)
+不,bù,1,1,true,no; not,no
+有,yǒu,1,1,true,to have; there is,tener; haber
+他,tā,1,1,true,he; him,él; lo; le
+这,zhè,1,1,true,this; these,este; esta; esto
+就,jiù,1,2,true,then; precisely; right away,entonces; justamente; enseguida
+个,gè,1,1,true,MW for people and things (general),"clasificador (general, para personas y cosas)"
+人,rén,1,1,true,person; people,persona; gente
+和,hé,1,1,true,and; with,y; con
+我们,wǒ men,1,1,true,we; us,nosotros; nos
+要,yào,1,2,true,to want; to need; going to (future),querer; necesitar; ir a (futuro)
+说,shuō,1,,true,to speak; to say,hablar; decir
+好,hǎo,1,1,true,good; well,bueno; bien
+一,yī,1,1,true,one; a,uno; un; una
+也,yě,1,2,true,also; too,también
+会,huì,1,1,true,to know how to; can; will (likely future),saber (hacer); poder; (probabilidad futura)
+都,dōu,1,1,true,all; (emphatic) already,todos; todo; (enfático) ya
+对,duì,1,4,true,"correct; to be right; toward; regarding; MW for couples, pairs","correcto; tener razón; hacia; respecto a; clasificador (para parejas, pares)"
+上,shàng,1,1,true,up; above; to go up; previous,"arriba; encima; subir; anterior, pasado (上个月)"
+到,dào,1,2,true,to arrive; to reach; until,llegar; alcanzar; hasta
+来,lái,1,1,true,to come,venir
+很,hěn,1,1,true,very,muy
+还,hái,1,2,true,still; yet; in addition,todavía; aún; además
+还,huán,1,,true,"to return; to pay back (a debt, a loan)","devolver; pagar (una deuda, lo prestado)"
+去,qù,1,1,true,to go,ir
+她,tā,1,1,true,she; her,ella; la; le
+着,zhe,1,2,true,(particle: ongoing action or state),(partícula de acción o estado en curso)
+想,xiǎng,1,1,true,to want; to think; to miss,querer; pensar; echar de menos
+没有,méi yǒu,1,,true,to not have; there is not; (past negation: didn't),no tener; no haber; (negación de pasado)
+给,gěi,1,2,true,to give; to; for (someone's benefit),dar; a; para (beneficio de)
+能,néng,1,1,true,can; to be able to,poder; ser capaz de
+那,nà,1,1,true,"that; those; (at the start of a sentence) then, in that case","ese; eso; aquel; aquello; (al empezar la frase) entonces, en ese caso"
+他们,tā men,1,,true,they; them,ellos; los; les
+看,kàn,1,1,true,to see; to look at; to read,ver; mirar; leer
+做,zuò,1,1,true,to do; to make,hacer; fabricar
+什么,shén me,1,1,true,what?; something; anything,qué; algo; cualquier cosa
+吧,ba,1,2,true,(particle: suggestion or supposition),(partícula de sugerencia o suposición)
+点,diǎn,1,1,true,point; a little; o'clock; to order (food),punto; un poco; (indica la hora: 三点 las tres); pedir (comida)
+过,guò,1,4,true,to pass; to cross; to spend (time); to celebrate (a holiday),pasar; cruzar; pasar (el tiempo); celebrar (una fiesta)
+没,méi,1,1,true,to not have; (past negation: didn't),no (haber o tener); negación de pasado
+大,dà,1,1,true,big; older,grande; mayor (de edad)
+下,xià,1,1,true,down; below; to go down; next; MW for times an action occurs,abajo; debajo; bajar; siguiente; clasificador (para veces de una acción)
+从,cóng,1,2,true,from; since,desde; de; a partir de
+中,zhōng,1,,true,center; middle; within,centro; medio; dentro de
+里,lǐ,1,1,true,inside; in,dentro; en el interior
+真,zhēn,1,2,true,real; truly; really,verdadero; de verdad; realmente
+现在,xiàn zài,1,1,true,now; at the moment,ahora; en este momento
+年,nián,1,1,true,year,año
+用,yòng,1,3,true,to use,usar; emplear
+多,duō,1,1,true,"much; many; how (+ adj.: how old, how far)",mucho; cuánto
+两,liǎng,1,2,true,two (quantity),dos (cantidad)
+吗,ma,1,1,true,(yes-no question particle),(partícula interrogativa de sí o no)
+天,tiān,1,,true,day; sky; heaven,día; cielo
+等,děng,1,4,true,"to wait; et cetera; class, rank","esperar; etcétera; clase, rango"
+出,chū,1,2,true,to go out; to produce; to take out,salir; producir; sacar
+太,tài,1,1,true,"too; so, very (in exclamations)","demasiado; muy, tan (en exclamaciones)"
+最,zuì,1,2,true,the most; -est,el más; lo más (superlativo)
+再,zài,1,2,true,again; then; later,otra vez; de nuevo; luego
+呢,ne,1,1,true,"(question particle: and...?, what about...?)",(partícula interrogativa; ¿y...?)
+次,cì,1,2,true,"time (occurrence); MW for occasions, times","vez; clasificador (para ocasiones, veces)"
+小,xiǎo,1,1,true,small; young,pequeño; joven
+知道,zhī dào,1,2,true,to know; to find out about,saber; enterarse de
+时候,shí hou,1,1,true,moment; a while; when,momento; rato; cuando
+走,zǒu,1,2,true,to walk; to go; to leave,andar; caminar; irse
+工作,gōng zuò,1,1,true,to work; work; job,trabajar; trabajo; empleo
+事,shì,1,,true,matter; thing; affair,asunto; cosa; cuestión
+后,hòu,1,,true,behind; after; later,detrás; después; luego
+家,jiā,1,1,true,"home; family; MW for companies, shops","casa; hogar; familia; clasificador (para empresas, tiendas)"
+你们,nǐ men,1,,true,you (plural),vosotros; ustedes
+前,qián,1,,true,front; before; previous,delante; antes; anterior
+时间,shí jiān,1,2,true,time; point in time,tiempo; hora (momento)
+怎么,zěn me,1,1,true,how; why (with surprise); what,cómo; por qué (con extrañeza); qué
+爱,ài,1,1,true,to love; to be fond of; to like a lot,amar; querer; gustar mucho
+地,de,1,3,true,"(adverb particle: -ly, placed before the verb)","(partícula que forma adverbios, delante del verbo)"
+地,dì,1,3,true,earth; ground; place,tierra; suelo; lugar
+这些,zhè xiē,1,,true,these,estos; estas
+跟,gēn,1,3,true,with; to follow,con; seguir a
+喜欢,xǐ huan,1,1,true,to like; to be fond of,gustar; tener afición a
+吃,chī,1,1,true,to eat,comer
+谁,shéi,1,1,true,who,quién
+新,xīn,1,2,true,new,nuevo
+找,zhǎo,1,2,true,to look for; to give change,buscar; dar el cambio
+快,kuài,1,2,true,fast; quickly; soon; about to,rápido; deprisa; pronto; a punto de
+打,dǎ,1,,true,to hit; to play (with the hands); to make (a call),golpear; jugar (con la mano); hacer (una llamada)
+还有,hái yǒu,1,,true,in addition; also; there is still some left,además; también; aún queda
+今天,jīn tiān,1,1,true,today,hoy
+比,bǐ,1,2,true,more... than (comparison marker); to compare,más... que (comparativo); comparar
+话,huà,1,,true,words; speech; what is said,palabras; habla; lo que se dice
+还是,hái shi,1,3,true,still; or (in questions); had better,todavía; o (en preguntas); mejor
+月,yuè,1,1,true,month; moon,mes; luna
+觉得,jué de,1,2,true,to think that; to feel that; to seem,pensar que; sentir que; parecer
+看到,kàn dào,1,,true,to see; to catch sight of,ver; alcanzar a ver
+一起,yī qǐ,1,2,true,together; in the same place,juntos; en el mismo sitio
+起来,qǐ lai,1,4,false,to get up; (after a verb: to start doing; upward),levantarse; (complemento: ponerse a; hacia arriba)
+起来,qǐ lái,1,4,true,to get up; (after a verb: to start doing),levantarse; ponerse a (complemento)
+起,qǐ,1,,true,"to raise; to get up; to start; to arise; MW for incidents, cases","levantar(se); empezar; surgir; clasificador (para sucesos, casos)"
+几,jǐ,1,1,true,how many; a few,"cuántos; algunos, unos pocos"
+见,jiàn,1,,true,to see; to meet,ver; encontrarse con
+车,chē,1,,true,car; vehicle,coche; vehículo
+一些,yī xiē,1,,true,some; a few; a little,algunos; unos; un poco de
+找到,zhǎo dào,1,,true,to find; to come across,encontrar; dar con
+听,tīng,1,1,true,to listen; to hear; MW for cans,escuchar; oír; clasificador (para latas)
+手,shǒu,1,,true,hand,mano
+非常,fēi cháng,1,2,true,very; extremely,muy; extraordinariamente
+开,kāi,1,1,true,to open; to turn on; to drive,abrir; encender; conducir
+叫,jiào,1,1,true,to call; to be called; to shout; to tell (someone) to do; to ask for,llamar(se); gritar; mandar (que haga algo); pedir
+孩子,hái zi,1,2,true,child,niño; hijo
+这里,zhè lǐ,1,,true,here,aquí
+别,bié,1,2,true,"don't (prohibition); other, different","no (prohibición); otro, distinto"
+请,qǐng,1,1,true,to ask; to invite; please,pedir; invitar; por favor
+钱,qián,1,1,true,money,dinero
+本,běn,1,1,true,"MW for books, magazines; root; this","clasificador (para libros, revistas); raíz; este"
+回,huí,1,1,true,to go back; to return; MW for times,volver; regresar; clasificador (para veces)
+东西,dōng xi,1,1,true,thing; object,cosa; objeto
+三,sān,1,1,true,three; 3,tres
+一样,yī yàng,1,3,true,same; the same (as),igual; lo mismo (que)
+买,mǎi,1,1,true,to buy; to purchase,comprar
+重要,zhòng yào,1,3,true,important,importante
+问,wèn,1,2,true,to ask; to inquire,preguntar
+告诉,gào su,1,2,true,to tell; to inform; to let know,decir; contar; avisar
+出来,chū lái,1,,true,to come out; to appear; to arise,salir; aparecer; surgir
+出来,chu lai,1,,false,"to come out; (after a verb: outward, or result)",salir; (complemento de dirección o resultado: hacia fuera)
+地方,dì fang,1,3,true,place; spot,lugar; sitio
+最后,zuì hòu,1,4,true,in the end; last; finally,al final; último; por último
+岁,suì,1,1,true,years old,años (de edad)
+老,lǎo,1,3,true,old; elderly; long-standing,viejo; mayor; de siempre
+行,xíng,1,4,true,"to be OK, all right; to be capable; to go; to walk","estar bien, vale; ser capaz; ir; andar"
+号,hào,1,2,true,number; day of the month; size,número; día del mes; talla
+住,zhù,1,1,true,to live; to reside; to stay,vivir; residir; alojarse
+放,fàng,1,3,true,to put; to leave (something); to release,poner; dejar; soltar
+朋友,péng you,1,1,true,friend,amigo; amiga
+拿,ná,1,3,true,to take; to hold; to carry,coger; sostener; llevar
+高,gāo,1,2,true,tall; high,alto
+正,zhèng,1,5,true,straight; exactly; (action happening right now),recto; justo; (acción justo en curso)
+先,xiān,1,3,true,first; before,primero; antes
+得到,dé dào,1,,true,to get; to obtain; to receive,obtener; conseguir; recibir
+那些,nà xiē,1,,true,those,aquellos; esos
+准备,zhǔn bèi,1,2,true,to prepare; to be about to,preparar(se); disponerse a
+水,shuǐ,1,1,true,water,agua
+进,jìn,1,2,true,to enter; to advance,entrar; avanzar
+写,xiě,1,1,true,to write,escribir
+国家,guó jiā,1,3,true,country; nation; state,país; nación; estado
+您,nín,1,2,true,you (polite),usted (cortés)
+电话,diàn huà,1,,true,telephone; phone call; phone number,teléfono; llamada; número de teléfono
+女,nǚ,1,,true,female; woman,femenino; mujer
+送,sòng,1,2,true,to send; to give as a gift; to accompany,enviar; regalar; acompañar
+分,fēn,1,3,true,to divide; minute; point (score); cent,dividir; minuto; punto (nota); céntimo
+笑,xiào,1,2,true,to laugh; to smile; to laugh at,reír; sonreír; reírse de
+女人,nǚ rén,1,2,true,woman,mujer
+女人,nǚ ren,1,2,false,wife,mujer
+小时,xiǎo shí,1,2,true,hour,hora (sesenta minutos)
+有些,yǒu xiē,1,,true,some; somewhat,algunos; un poco
+帮,bāng,1,,true,to help; MW for groups of people,ayudar; clasificador (para grupos de personas)
+日,rì,1,1,true,day; date (of the month); sun,día; fecha (del mes); sol
+别人,bié ren,1,3,true,other people; others; other person,otros; los demás; otra persona
+站,zhàn,1,3,true,station; to stand; to stop; MW for stops,estación; estar de pie; parar(se); clasificador (para paradas)
+路,lù,1,2,true,road; street; route; line (bus),camino; calle; ruta; línea (de autobús)
+男人,nán rén,1,2,true,man,hombre
+正在,zhèng zài,1,2,true,(in the middle of doing something),(justo) estar haciendo algo
+门,mén,1,2,true,"door; MW for school subjects, courses","puerta; clasificador (para asignaturas, cursos)"
+喝,hē,1,1,true,to drink,beber
+学校,xué xiào,1,1,true,school,escuela; colegio
+穿,chuān,1,2,true,to wear; to put on (clothes),vestir; ponerse (ropa)
+坐,zuò,1,1,true,to sit; to take (a vehicle),sentarse; tomar (un transporte)
+花,huā,1,3,true,flower; to spend (money or time),flor; gastar (dinero o tiempo)
+早,zǎo,1,,true,early; (good morning),temprano; (buenos días)
+们,men,1,,true,(plural marker for pronouns and people),(marca de plural en pronombres y personas)
+身上,shēn shang,1,,true,on one's body; at hand,encima (del cuerpo); a mano
+干,gān,1,4,true,dry; empty; in vain,seco; vacío; en vano
+干,gàn,1,4,true,to do; to work,hacer; trabajar
+认识,rèn shi,1,1,true,to know (someone); to recognize,conocer; reconocer
+睡,shuì,1,,true,to sleep,dormir
+明天,míng tiān,1,1,true,tomorrow,mañana (el día siguiente)
+回来,huí lai,1,,true,to return; to come back,volver; regresar (hacia aquí)
+四,sì,1,1,true,four; 4,cuatro
+块,kuài,1,1,true,"MW for pieces, chunks; yuan (colloquial)","clasificador (para trozos, piezas); yuan (coloquial)"
+外,wài,1,2,true,outside; exterior; foreign,fuera; exterior; extranjero
+晚上,wǎn shang,1,2,true,evening; night; in the evening,noche; por la noche
+妈,mā,1,,true,mom; mother,mamá; madre
+球,qiú,1,,true,ball; ball game,pelota; balón; juego de pelota
+谢谢,xiè xie,1,1,true,thanks,gracias
+学,xué,1,,true,to learn; to study,aprender; estudiar
+多少,duō shǎo,1,1,false,more or less; somewhat; amount,más o menos; algo; cantidad
+多少,duō shao,1,1,true,how much; how many,cuánto; cuántos
+妈妈,mā ma,1,1,true,mom,mamá
+第二,dì èr,1,,true,second,segundo
+错,cuò,1,2,true,mistake; wrong; wrongly,error; equivocado; mal
+少,shǎo,1,1,true,few; little; to lack,poco; escaso; faltar
+别的,bié de,1,,true,other; else,otro; lo demás
+难,nán,1,3,true,difficult,difícil
+电影,diàn yǐng,1,1,true,movie; film,película
+间,jiān,1,,true,MW for rooms; between,clasificador (para habitaciones); entre
+哪,nǎ,1,1,true,which; what,cuál; qué
+跑,pǎo,1,,true,to run,correr
+回家,huí jiā,1,,true,to return home,volver a casa
+昨天,zuó tiān,1,1,true,yesterday,ayer
+晚,wǎn,1,,true,"late; evening, night",tarde (no temprano); noche
+书,shū,1,1,true,book,libro
+五,wǔ,1,1,true,five; 5,cinco
+先生,xiān sheng,1,1,true,mister; husband; teacher,señor; marido; profesor
+男,nán,1,,true,male; man,masculino; hombre
+动,dòng,1,,true,to move,moverse; mover
+医院,yī yuàn,1,1,true,hospital,hospital
+重,zhòng,1,5,true,heavy; serious; important,pesado; grave; importante
+真的,zhēn de,1,,true,really; truly; true,de verdad; realmente; verdadero
+子,zǐ,1,,false,son; seed,hijo; semilla
+子,zi,1,,true,(noun suffix),"(sufijo de sustantivos: 桌子 mesa, 儿子 hijo)"
+远,yuǎn,1,2,true,far; distant,lejos; lejano
+口,kǒu,1,3,true,mouth; MW for family members,boca; clasificador (para miembros de la familia)
+学生,xué sheng,1,1,true,student; schoolchild,estudiante; alumno
+二,èr,1,1,true,two,dos
+儿子,ér zi,1,1,true,son,hijo (varón)
+明白,míng bai,1,3,true,to understand; clear,entender; comprender; claro
+杯,bēi,1,,true,"MW for cups, glasses; glass; cup","clasificador (para tazas, vasos, copas); vaso; taza"
+记得,jì de,1,3,true,to remember,acordarse; recordar
+歌,gē,1,,true,song,canción
+半,bàn,1,3,true,half,mitad; medio
+中国,Zhōng guó,1,1,true,China,China
+身体,shēn tǐ,1,2,true,body; health,cuerpo; salud
+元,yuán,1,2,true,yuan (currency unit),yuan (unidad monetaria)
+哪里,nǎ lǐ,1,,true,where,dónde
+包,bāo,1,3,true,bag; to wrap; MW for packages,bolso; bolsa; envolver; clasificador (para paquetes)
+楼,lóu,1,3,true,"building; floor, story","edificio; planta, piso"
+那里,nà li,1,,true,there; that place,allí; ese lugar
+介绍,jiè shào,1,2,true,to introduce; to present; to recommend,presentar; dar a conocer; recomendar
+电视,diàn shì,1,1,true,television; TV,televisión
+飞,fēi,1,,true,to fly,volar
+下午,xià wǔ,1,1,true,afternoon,tarde (después del mediodía)
+出去,chū qù,1,,true,to go out,salir (ir fuera)
+学习,xué xí,1,1,true,to learn; to study,aprender; estudiar
+老师,lǎo shī,1,1,true,teacher,profesor; maestro
+六,liù,1,1,true,six; 6,seis
+唱,chàng,1,,true,to sing,cantar
+大学,dà xué,1,,true,university; college,universidad
+医生,yī shēng,1,1,true,doctor,médico; doctor
+病,bìng,1,,true,illness; to get sick; to be sick,enfermedad; enfermar; estar enfermo
+名字,míng zi,1,1,true,name (of a person or thing),nombre
+她们,tā men,1,,true,they; them (for females),ellas
+马上,mǎ shàng,1,3,true,right away; immediately,enseguida; inmediatamente
+今年,jīn nián,1,,true,this year,este año
+手机,shǒu jī,1,2,true,cell phone,móvil; teléfono móvil
+忙,máng,1,2,true,busy; to be busy,ocupado; estar ocupado
+十,shí,1,1,true,ten; 10,diez
+看见,kàn jiàn,1,1,true,to see; to catch sight of,ver; alcanzar a ver
+听到,tīng dào,1,,true,to hear; to catch (a sound),oír; alcanzar a oír
+女儿,nǚ ér,1,1,true,daughter,hija
+说话,shuō huà,1,1,true,to speak; to chat,hablar; charlar
+汽车,qì chē,1,,true,car; automobile,coche; automóvil
+爸爸,bà ba,1,1,true,dad; father,papá; padre
+字,zì,1,1,true,character; letter; written word,carácter; letra; palabra escrita
+高兴,gāo xìng,1,1,true,happy; cheerful,contento; alegre
+白,bái,1,2,true,white,blanco
+去年,qù nián,1,2,true,last year,el año pasado
+热,rè,1,1,true,hot; heat,caliente; calor; caluroso
+试,shì,1,4,true,to try; to attempt,probar; intentar
+来到,lái dào,1,,true,to arrive; to come,llegar a; venir a
+睡觉,shuì jiào,1,1,true,to sleep; to go to bed,dormir; acostarse
+电脑,diàn nǎo,1,1,true,computer,ordenador; computadora
+票,piào,1,2,true,ticket,entrada; billete; boleto
+西,xī,1,3,true,west,oeste
+床,chuáng,1,,true,"bed; MW for blankets, quilts","cama; clasificador (para mantas, edredones)"
+回到,huí dào,1,,true,to return to,volver a; regresar a
+第,dì,1,,true,"(ordinal prefix: 1st, 2nd...)",(prefijo de número ordinal)
+差,chà,1,3,true,to lack; bad; inferior,faltar; malo; inferior
+家里,jiā lǐ,1,,true,at home; home,en casa; el hogar
+教,jiāo,1,3,true,to teach,enseñar
+教,jiào,1,3,false,"religion; teaching, education","religión; enseñanza, educación"
+不用,bù yòng,1,,true,no need to; not necessary,no hace falta; no es necesario
+读,dú,1,1,true,to read,leer
+忘,wàng,1,,true,to forget,olvidar
+认真,rèn zhēn,1,3,true,serious; conscientious; carefully,serio; concienzudo; con esmero
+冷,lěng,1,1,true,cold,frío
+房子,fáng zi,1,,true,house; home,casa; vivienda
+电,diàn,1,,true,electricity; (electric) light,electricidad; luz (eléctrica)
+山,shān,1,,true,mountain; hill,montaña; monte
+常,cháng,1,,true,often; frequently,a menudo; con frecuencia
+飞机,fēi jī,1,1,true,airplane,avión
+早上,zǎo shang,1,2,true,early morning,la mañana (temprano)
+回答,huí dá,1,2,true,to answer; to reply; answer,responder; contestar; respuesta
+记,jì,1,,true,to note down; to remember,apuntar; recordar
+关,guān,1,3,true,to close; to turn off,cerrar; apagar
+哥,gē,1,,true,elder brother,hermano mayor
+爸,bà,1,,true,dad,papá
+风,fēng,1,,true,wind,viento
+回去,huí qu,1,,true,to return; to go back,volver; regresar (allá)
+累,lèi,1,2,true,tired,cansado
+打开,dǎ kāi,1,,true,to open; to turn on,abrir; encender
+病人,bìng rén,1,,true,sick person; patient,enfermo; paciente
+肉,ròu,1,,true,meat,carne
+打电话,dǎ diàn huà,1,1,true,to make a telephone call,llamar por teléfono
+休息,xiū xi,1,2,true,to rest; rest,descansar; descanso
+班,bān,1,3,true,"class (group); shift; MW for groups, scheduled transport","clase (grupo); turno; clasificador (para grupos, transportes regulares)"
+坏,huài,1,3,true,bad; spoiled; broken,malo; estropeado; roto
+一边,yī biān,1,3,true,one side; at the same time; while,un lado; a la vez; mientras
+洗,xǐ,1,2,true,to wash,lavar
+有的,yǒu de,1,,true,some,algunos; algún
+毛,máo,1,5,true,hair; wool; mao (0.1 yuan),"pelo; lana; mao (0,1 yuan)"
+忘记,wàng jì,1,3,true,to forget,olvidar
+房间,fáng jiān,1,2,true,room,habitación; cuarto
+八,bā,1,1,true,eight; 8,ocho
+左,zuǒ,1,,true,left,izquierda
+吃饭,chī fàn,1,,true,to eat (a meal),comer (una comida)
+动作,dòng zuò,1,4,true,movement; action,movimiento; acción
+七,qī,1,1,true,seven; 7,siete
+菜,cài,1,1,true,dish (food); vegetable,plato (comida); verdura
+衣服,yī fu,1,1,true,clothes,ropa
+饿,è,1,3,true,to be hungry; hungry,tener hambre; hambriento
+右,yòu,1,,true,right,derecha
+树,shù,1,3,true,tree,árbol
+上班,shàng bān,1,2,true,to go to work; to work,ir a trabajar; trabajar
+生日,shēng rì,1,2,true,birthday,cumpleaños
+东,dōng,1,3,true,east,este (punto cardinal)
+姐姐,jiě jie,1,2,true,older sister,hermana mayor
+课,kè,1,2,true,class; lesson; subject,clase; lección; asignatura
+国,guó,1,,true,country; nation,país; nación
+饭,fàn,1,,true,meal; cooked rice,comida; arroz cocido
+一半,yī bàn,1,,true,half,la mitad
+家人,jiā rén,1,,true,family members; one's family,familiares; los de la familia
+有时,yǒu shí,1,,true,sometimes,a veces
+小姐,xiǎo jie,1,1,true,miss; young lady,señorita
+对不起,duì bu qǐ,1,1,true,I'm sorry; pardon me; excuse me,lo siento; perdón; disculpa
+进去,jìn qù,1,,true,to go in,entrar (hacia dentro)
+哥哥,gē ge,1,2,true,older brother,hermano mayor
+没什么,méi shén me,1,,true,nothing; it's nothing; never mind,nada; no es nada; no importa
+路上,lù shang,1,,true,on the road; on the way,por el camino; de camino
+天气,tiān qì,1,1,true,weather,tiempo (meteorológico)
+最好,zuì hǎo,1,4,true,best; had better,lo mejor; más vale (que)
+南,nán,1,3,true,south,sur
+考试,kǎo shì,1,2,true,exam; to take an exam,examen; hacer un examen
+有时候,yǒu shí hou,1,,true,sometimes,a veces
+慢,màn,1,2,true,slow,lento; despacio
+旁边,páng biān,1,2,true,next to; beside,al lado; junto a
+同学,tóng xué,1,1,true,classmate,compañero de clase
+北,běi,1,,true,north,norte
+帮忙,bāng máng,1,3,true,to help; to lend a hand,ayudar; echar una mano
+进来,jìn lái,1,,true,to come in,entrar (hacia aquí)
+见面,jiàn miàn,1,3,true,to meet; to see each other,verse; encontrarse
+好看,hǎo kàn,1,,true,"pretty; good-looking; good, interesting (book, movie)","bonito; guapo; bueno, interesante (libro, película)"
+中间,zhōng jiān,1,3,true,in the middle; the center; between,en medio; el centro; entre
+女生,nǚ shēng,1,,true,girl; schoolgirl; female student,chica; alumna; estudiante (mujer)
+茶,chá,1,1,true,tea,té
+地点,dì diǎn,1,,true,place; site; location,lugar; sitio; ubicación
+雨,yǔ,1,,true,rain,lluvia
+星期,xīng qī,1,1,true,week; day of the week,semana; día de la semana
+车上,chē shàng,1,,true,in the car; in the vehicle,en el coche; en el vehículo
+考,kǎo,1,,true,to examine; to take an exam,examinar(se); presentarse a un examen
+九,jiǔ,1,1,true,nine; 9,nueve
+妹妹,mèi mei,1,2,true,younger sister,hermana menor
+生气,shēng qì,1,3,true,to get angry; to be angry,enfadarse; estar enfadado
+地上,dì shang,1,,true,on the ground; on the floor,en el suelo
+上午,shàng wǔ,1,1,true,morning,la mañana (antes del mediodía)
+一会儿,yī huìr,1,3,true,a while; a moment; in a moment,un rato; un momento; enseguida
+贵,guì,1,2,true,expensive,caro
+记住,jì zhu,1,,true,to remember; to memorize; to keep in mind,recordar; memorizar; tener presente
+下次,xià cì,1,,true,next time,la próxima vez
+知识,zhī shi,1,4,true,knowledge; learning,conocimiento; saber
+机场,jī chǎng,1,2,true,airport,aeropuerto
+学院,xué yuàn,1,,true,college; institute; school,facultad; instituto; escuela superior
+老人,lǎo rén,1,,true,elderly person; older person,anciano; persona mayor
+页,yè,1,4,true,page,página
+工人,gōng rén,1,5,true,worker,trabajador; obrero
+那边,nà bian,1,,true,over there; that way; that side,allá; por allí; aquel lado
+弟弟,dì di,1,2,true,younger brother,hermano menor
+干净,gān jìng,1,3,true,clean,limpio
+在家,zài jiā,1,,true,to be at home,estar en casa
+百,bǎi,1,2,true,hundred,cien; centenar
+网上,wǎng shàng,1,,true,online,en internet; en línea
+好吃,hǎo chī,1,2,true,tasty; delicious,rico; sabroso
+再见,zài jiàn,1,1,true,goodbye; see you later,adiós; hasta luego
+明年,míng nián,1,,true,next year,el año que viene
+妹,mèi,1,,true,younger sister,hermana menor
+这儿,zhèr,1,,true,here,aquí
+哪儿,nǎr,1,,true,where,dónde
+不对,bù duì,1,,true,incorrect; wrong; not right,incorrecto; mal; no está bien
+中午,zhōng wǔ,1,1,true,noon; midday,mediodía
+起床,qǐ chuáng,1,2,true,to get out of bed; to get up,levantarse (de la cama)
+是不是,shì bù shì,1,,true,is it or isn't it?; right?,¿es o no?; ¿verdad?
+开车,kāi chē,1,,true,to drive a car,conducir; manejar
+干什么,gàn shén me,1,,true,what are you doing?; what for?,¿qué haces?; ¿para qué?
+奶,nǎi,1,,true,milk,leche
+门口,mén kǒu,1,,true,doorway; entrance,la puerta; la entrada
+常常,cháng cháng,1,,true,often; frequently,a menudo; con frecuencia
+这边,zhè biān,1,,true,over here; this side,por aquí; este lado
+男生,nán shēng,1,,true,boy; male student,chico; alumno (varón)
+火车,huǒ chē,1,,true,train,tren
+奶奶,nǎi nai,1,3,true,grandmother (paternal),abuela (paterna)
+上次,shàng cì,1,,true,last time,la última vez; la vez anterior
+唱歌,chàng gē,1,2,true,to sing,cantar
+右边,yòu bian,1,2,true,the right; the right side,la derecha; el lado derecho
+上学,shàng xué,1,,true,to go to school; to go to class,ir a la escuela; ir a clase
+牛奶,niú nǎi,1,2,true,cow's milk,leche (de vaca)
+女朋友,nǚ péng you,1,,true,girlfriend,novia
+上课,shàng kè,1,,true,to have class; to teach a class,tener clase; dar clase
+爷爷,yé ye,1,3,true,grandfather (paternal),abuelo (paterno)
+听见,tīng jiàn,1,,true,to hear; to catch (a sound),oír; alcanzar a oír
+新年,xīn nián,1,,true,New Year,Año Nuevo
+男朋友,nán péng you,1,,true,boyfriend,novio
+下班,xià bān,1,,true,to finish work; to get off work,salir del trabajo; terminar la jornada
+水果,shuǐ guǒ,1,1,true,fruit,fruta
+读书,dú shū,1,,true,to read; to study; to attend school,leer; estudiar; cursar estudios
+那儿,nàr,1,,true,there,allí; allá
+商店,shāng diàn,1,1,true,store; shop,tienda; comercio
+鸡蛋,jī dàn,1,2,true,(chicken) egg,huevo (de gallina)
+没关系,méi guān xi,1,1,true,it's OK; it doesn't matter,no pasa nada; no importa
+地图,dì tú,1,3,true,map,mapa; plano
+姐,jiě,1,,true,older sister,hermana mayor
+坐下,zuò xia,1,,true,to sit down,sentarse
+零,líng,1,1,true,zero,cero
+桌子,zhuō zi,1,1,true,table; desk,mesa; escritorio
+白天,bái tiān,1,,true,daytime; during the day,el día; de día
+请问,qǐng wèn,1,,true,excuse me (when asking); may I ask…?,disculpe (al preguntar); ¿puedo preguntar…?
+哪些,nǎ xiē,1,,true,which (ones); what (of several),cuáles; qué (de varios)
+晚饭,wǎn fàn,1,,true,dinner,la cena
+小学,xiǎo xué,1,,true,elementary school; primary school,escuela primaria
+图书馆,tú shū guǎn,1,3,true,library,biblioteca
+开玩笑,kāi wán xiào,1,4,true,to joke; to play a joke,bromear; hacer una broma
+国外,guó wài,1,,true,abroad; overseas,el extranjero
+日期,rì qī,1,5,true,date,fecha
+饭店,fàn diàn,1,,true,restaurant; hotel,restaurante; hotel
+中学,zhōng xué,1,,true,secondary school; middle school,instituto; (escuela) secundaria
+上网,shàng wǎng,1,3,true,to go online; to browse the internet,conectarse a internet; navegar
+商场,shāng chǎng,1,,true,shopping mall; department store,centro comercial; gran almacén
+楼下,lóu xià,1,,true,downstairs,abajo (piso de abajo)
+面包,miàn bāo,1,3,true,bread,pan
+外国,wài guó,1,,true,foreign (country),país extranjero; del extranjero
+生病,shēng bìng,1,2,true,to fall ill,enfermar; ponerse enfermo
+好听,hǎo tīng,1,,true,pleasant to hear,bonito (de oír); agradable al oído
+开会,kāi huì,1,,true,to have a meeting; to meet,tener una reunión; reunirse
+钱包,qián bāo,1,,true,wallet; coin purse,cartera; monedero
+大学生,dà xué shēng,1,,true,university student; college student,(estudiante) universitario
+车站,chē zhàn,1,,true,station; stop,estación; parada
+走路,zǒu lù,1,,true,to walk; to go on foot,caminar; andar; ir a pie
+小朋友,xiǎo péng yǒu,1,,true,child; little one,niño; pequeño
+左边,zuǒ bian,1,2,true,the left; the left side,la izquierda; el lado izquierdo
+北京,Běi jīng,1,1,true,Beijing,Pekín; Beijing
+有用,yǒu yòng,1,,true,useful,útil; que sirve
+爱好,ài hào,1,3,true,hobby; interest,afición; pasatiempo
+不大,bù dà,1,,true,not very; not much,no muy; no mucho
+午饭,wǔ fàn,1,,true,lunch,el almuerzo; la comida (mediodía)
+上车,shàng chē,1,,true,to get on (a vehicle),subir (a un vehículo)
+马路,mǎ lù,1,,true,street; road,calle; carretera
+门票,mén piào,1,,true,admission ticket,entrada (de acceso)
+机票,jī piào,1,,true,plane ticket,billete de avión
+楼上,lóu shàng,1,,true,upstairs,arriba (piso de arriba)
+打球,dǎ qiú,1,,true,to play ball,jugar (a la pelota)
+下雨,xià yǔ,1,1,true,to rain,llover
+下车,xià chē,1,,true,to get off (a vehicle),bajar (de un vehículo)
+杯子,bēi zi,1,1,true,cup; glass,vaso; taza
+放假,fàng jià,1,,true,to be on vacation; to have a day off,estar de vacaciones; tener fiesta
+路口,lù kǒu,1,,true,crossing; intersection (of roads),cruce; esquina (de calles)
+有名,yǒu míng,1,3,true,famous; well-known,famoso; conocido
+中文,Zhōng wén,1,4,true,Chinese language,chino (lengua escrita y hablada)
+弟,dì,1,,true,younger brother,hermano menor
+电视机,diàn shì jī,1,,true,television set,televisor; aparato de televisión
+早饭,zǎo fàn,1,,true,breakfast,desayuno
+一点儿,yī diǎnr,1,,true,a little; a bit,un poco; un poquito
+书店,shū diàn,1,,true,bookstore,librería
+放学,fàng xué,1,,true,to get out of school (end of the school day),salir de clase (fin de la jornada escolar)
+关上,guān shàng,1,,true,"to close (door, window); to turn off","cerrar (puerta, ventana); apagar"
+玩儿,wánr,1,,true,to play; to have fun; to hang out,jugar; divertirse; salir por ahí
+半天,bàn tiān,1,,true,a long while; half a day,un buen rato; medio día
+星期天,Xīng qī tiān,1,,true,Sunday,domingo
+车票,chē piào,1,,true,ticket (for a bus or train),billete (de tren o autobús)
+看病,kàn bìng,1,,true,to visit a doctor; to see a patient,ir al médico; ver a un paciente
+电影院,diàn yǐng yuàn,1,,true,movie theater,cine (sala)
+前天,qián tiān,1,,true,the day before yesterday,anteayer
+后天,hòu tiān,1,,true,the day after tomorrow,pasado mañana
+渴,kě,1,3,true,thirsty,tener sed; sediento
+洗手间,xǐ shǒu jiān,1,3,true,bathroom; restroom; toilet,baño; aseo; servicio
+下课,xià kè,1,,true,to get out of class; to finish class,salir de clase; terminar la clase
+请假,qǐng jià,1,4,true,to ask for leave; to ask for a day off,pedir permiso (para faltar); pedir el día libre
+米饭,mǐ fàn,1,1,true,(cooked) rice,arroz (cocido)
+里边,lǐ bian,1,,true,inside,dentro; el interior
+外语,wài yǔ,1,,true,foreign language,lengua extranjera; idioma
+没事儿,méi shìr,1,,true,it's nothing; to be free,no pasa nada; estar libre
+一块儿,yī kuàir,1,,true,together,juntos; en compañía
+书包,shū bāo,1,,true,schoolbag; satchel,mochila (escolar); cartera
+小学生,xiǎo xué shēng,1,,true,elementary school student,alumno de primaria
+外边,wài bian,1,,true,outside; the exterior,fuera; afuera; el exterior
+中学生,zhōng xué shēng,1,,true,middle or high school student,estudiante de secundaria
+本子,běn zi,1,,true,notebook,cuaderno; libreta
+星期日,Xīng qī rì,1,,true,Sunday,domingo
+课本,kè běn,1,,true,textbook,libro de texto; manual
+汉语,Hàn yǔ,1,1,true,Chinese language,chino (idioma)
+后边,hòu bian,1,,true,behind; the back; the rear,detrás; atrás; la parte trasera
+西边,xī biān,1,,true,west; to the west,el oeste; al oeste
+上边,shàng bian,1,,true,above; on top; the upper part,arriba; encima; la parte de arriba
+打车,dǎ chē,1,,true,to take a taxi,coger un taxi
+东边,dōng bian,1,,true,east; to the east,el este; al este
+包子,bāo zi,1,5,true,bao (steamed stuffed bun),baozi (bollo al vapor relleno)
+不客气,bù kè qi,1,1,true,you're welcome; don't mention it,de nada; no hay de qué
+南边,nán bian,1,,true,south; to the south,el sur; al sur
+北边,běi biān,1,,true,north; to the north,el norte; al norte
+女孩儿,nǚ háir,1,,true,girl,niña; chica
+下边,xià bian,1,,true,below; under; the bottom part,abajo; debajo; la parte de abajo
+汉字,hàn zì,1,,true,Chinese character,carácter chino; hanzi
+请进,qǐng jìn,1,,true,please come in; come in,pase; adelante
+好玩儿,hǎo wánr,1,,true,fun; entertaining,divertido; entretenido
+前边,qián bian,1,,true,in front; ahead; the front,delante; al frente; la parte delantera
+小孩儿,xiǎo háir,1,,true,child; kid,niño; crío
+教学楼,jiào xué lóu,1,,true,classroom building,edificio de aulas
+网友,wǎng yǒu,1,,true,online friend; Internet user,amigo de internet; internauta
+课文,kè wén,1,,true,text (of a lesson),texto (de la lección)
+请坐,qǐng zuò,1,,true,please sit down; have a seat,siéntese; tome asiento
+半年,bàn nián,1,,true,half a year,medio año
+听写,tīng xiě,1,,true,dictation; to take dictation,dictado; hacer un dictado
+一下儿,yī xiàr,1,,true,a moment; once (brief action),un momento; una vez (acción breve)
+有一些,yǒu yī xiē,1,,true,some; a bit,algunos; un poco
+男孩儿,nán háir,1,,true,boy,niño; chico
+面条儿,miàn tiáor,1,,true,noodles,fideos; tallarines
